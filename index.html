@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atelier de Blé is an artisan bakery crafting breads, cakes, and pastries for everyday celebrations.">
+  <title>Atelier de Blé | Artisan Bakery</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header: simple navigation inspired by the wireframe -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Atelier de Blé home">Atelier de Blé</a>
+
+      <ul class="nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <form class="search-form" role="search">
+          <label class="sr-only" for="site-search">Search bakery items</label>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input id="site-search" type="search" placeholder="Search" aria-label="Search bakery items">
+        </form>
+        <a class="cart-link" href="checkout.html" aria-label="View cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: video panel with title and primary call to action -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="video/bakery video1.mp4" type="video/mp4">
+      </video>
+      <div class="hero-content">
+        <p class="eyebrow">Small-batch bakery studio</p>
+        <h1 id="hero-title">Atelier de Blé</h1>
+        <p>Crafting sweet moments, one golden layer at a time.</p>
+        <a class="btn btn-primary" href="menu.html">Order Now</a>
+      </div>
+    </section>
+
+    <!-- Menu preview: card-based bread section -->
+    <section class="section menu-section" id="menu" aria-labelledby="bread-title">
+      <div class="section-heading split-heading">
+        <h2 id="bread-title">Fresh Baked Breads</h2>
+        <span aria-hidden="true"></span>
+      </div>
+
+      <div class="product-row" aria-label="Fresh baked bread options">
+        <article class="product-card">
+          <img src="image/melon bun.jpg" alt="Fresh melon bun on a bakery tray">
+          <div class="card-body">
+            <h3>Melon Bun</h3>
+            <p>A Japanese classic with an ultra-crispy, sweet cookie crust.</p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="image/Hazzlenut.jpg" alt="Savory bread topped with melted cheese">
+          <div class="card-body">
+            <h3>Classic Almond Croissant</h3>
+            <p>Crisp puff pastry with a velvety hazelnut filling, finished with a crunchy nutty topping.</p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="image/Rainsin Croasaint.jpg" alt="Soft matcha bun with cream filling">
+          <div class="card-body">
+            <h3>Glazed Raisin Danish</h3>
+            <p>Layers packed with sweet raisins and finished with a glossy, honey-like glaze.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-preview-actions">
+        <a class="btn btn-secondary" href="menu.html">View Full Menu</a>
+      </div>
+    </section>
+
+    <section class="section feature-section" aria-labelledby="cake-title">
+      <div class="section-heading reverse-heading">
+        <span aria-hidden="true"></span>
+        <h2 id="cake-title">Cakes Every Day</h2>
+      </div>
+
+      <div class="cake-carousel" data-cake-carousel>
+        <button class="triangle-btn triangle-btn-left" type="button" aria-label="Previous cake" data-carousel-prev></button>
+
+        <figure class="feature-image">
+          <img src="image/Oolong Peach.jpg" alt="Peach Blossom Oolong cake" data-carousel-image>
+        </figure>
+
+        <div class="feature-copy">
+          <p class="eyebrow" data-carousel-eyebrow>Signature slice</p>
+          <h3 data-carousel-title>Peach Blossom Oolong</h3>
+          <p data-carousel-description>Delicate oolong tea-infused sponge layered with sweet, juicy peach compote and light cream.</p>
+          <p class="cake-price" data-carousel-price>RM 129</p>
+          <a class="btn btn-secondary" href="menu.html">Reserve a Cake</a>
+        </div>
+
+        <button class="triangle-btn triangle-btn-right" type="button" aria-label="Next cake" data-carousel-next></button>
+      </div>
+
+      <div class="menu-preview-actions">
+        <a class="btn btn-secondary" href="menu.html">View Full Menu</a>
+      </div>
+    </section>
+    
+    <!-- Services: modern expansion of the menu concept -->
+    <section class="section services-section" aria-labelledby="services-title">
+      <div class="section-heading centered">
+        <p class="eyebrow">What we bake</p>
+        <h2 id="services-title">Artisan treats for quiet mornings and big celebrations</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <i class="fa-solid fa-bread-slice" aria-hidden="true"></i>
+          <h3>Daily Breads</h3>
+          <p>Soft buns, laminated pastries, and rustic loaves made in small batches.</p>
+        </article>
+
+        <article class="service-card">
+          <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+          <h3>Celebration Cakes</h3>
+          <p>Elegant layered cakes customized for birthdays, weddings, and milestones.</p>
+        </article>
+
+        <article class="service-card">
+          <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+          <h3>Cafe Pairings</h3>
+          <p>Seasonal pastries designed to pair beautifully with coffee and tea.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- About: full-width image banner plus story text -->
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-hero">
+        <h2 id="about-title">About Me</h2>
+      </div>
+
+      <div class="about-copy">
+        <p>Welcome to Atelier de Blé, where baking is treated as a fine art. Founded in the heart of the community, our artisan workshop is dedicated to crafting the finest sourdoughs, delicate pastries, and bespoke celebration cakes.</p>
+        <a class="btn btn-secondary" href="about.html">More</a>
+      </div>
+    </section>
+
+    <!-- Testimonials: trust-building social proof -->
+    <section class="section testimonials-section" aria-labelledby="testimonials-title">
+      <div class="section-heading centered">
+        <p class="eyebrow">Kind words</p>
+        <h2 id="testimonials-title">Loved by pastry people</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <figure class="testimonial-card">
+          <blockquote>Every loaf tastes thoughtful. The matcha bun is soft, balanced, and never too sweet.</blockquote>
+          <figcaption>Sarah L.</figcaption>
+        </figure>
+
+        <figure class="testimonial-card">
+          <blockquote>The Berry Bliss cake made our dinner feel special before anyone even took a bite.</blockquote>
+          <figcaption>Marcus T.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FAQ: concise customer questions -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading centered">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Before you order</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>How early should I order a custom cake?</summary>
+          <p>Please order at least three days ahead so our bakers can prepare your design and flavors with care.</p>
+        </details>
+
+        <details>
+          <summary>Do you offer pickup and delivery?</summary>
+          <p>Yes. Local pickup is available daily, and delivery can be arranged for larger cake and catering orders.</p>
+        </details>
+
+        <details>
+          <summary>Can I request allergy-friendly items?</summary>
+          <p>Tell us your needs before ordering. We will explain which items can be adjusted safely.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact: dark footer-style contact panel from the wireframe -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-brand">
+        <h2>Atelier de Blé</h2>
+        <address>4574, Haley Road Street<br>Malaysia</address>
+      </div>
+
+      <div class="contact-details">
+        <h2 id="contact-title">Contact Us</h2>
+        <ul>
+          <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="tel:+60165461235">+6016 546 1235</a></li>
+          <li><i class="fa-brands fa-instagram" aria-hidden="true"></i><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Atelier de Blé MYS</a></li>
+          <li><i class="fa-brands fa-facebook" aria-hidden="true"></i><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Atelier de Blé MYS</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: copyright and quick links -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Atelier de Blé. Crafted fresh daily.</p>
+    <a href="#home">Back to top</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

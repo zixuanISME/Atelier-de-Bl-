@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order breads, buns, pastries, and cakes from Atelier de Ble.">
+  <title>Menu | Atelier de Bl&eacute;</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html#home" aria-label="Atelier de Ble home">Atelier de Bl&eacute;</a>
+
+      <ul class="nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <form class="search-form" role="search">
+          <label class="sr-only" for="menu-search">Search bakery items</label>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input id="menu-search" type="search" placeholder="Search" aria-label="Search bakery items">
+        </form>
+        <a class="cart-link" href="checkout.html" aria-label="View cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-hero" aria-labelledby="menu-title">
+      <div class="menu-hero-content">
+        <h1 id="menu-title">Menu</h1>
+        <p>Crafting Sweet Moments, One Layer at a Time.</p>
+        <a class="btn btn-primary menu-order-btn" href="#breads">Order Now</a>
+      </div>
+    </section>
+
+    <div class="menu-category-nav" aria-label="Menu categories">
+     <a href="#breads" class="category-btn">Bread</a>
+     <a href="#cakes" class="category-btn">Cake</a>
+    </div>
+
+    <section class="section menu-products-section" id="breads" aria-labelledby="fresh-breads-title">
+      <div class="section-heading split-heading">
+        <h2 id="fresh-breads-title">Fresh Baked Breads</h2>
+        <span aria-hidden="true"></span>
+      </div>
+
+      <div class="menu-product-grid">
+        <article class="menu-product-card" id="melon-bun">
+          <img src="image/melon bun.jpg" alt="Melon bun" class="menu-product-image">
+          <h3>Melon Bun</h3>
+          <p>A Japanese classic with an ultra-crispy, sweet cookie crust.</p>
+          <strong>RM 4.90</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Melon Bun quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Melon Bun quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+        <article class="menu-product-card" id="corn-cheesy-bun">
+          <img src="image/Hazzlenut.jpg" alt="Corn cheesy bun" class="menu-product-image">
+          <h3>Classic Almond Croissant</h3>
+          <p>Crisp puff pastry with a velvety hazelnut filling, finished with a crunchy nutty topping.</p>
+          <strong>RM 6.20</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Classic Almond Croissant quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Classic Almond Croissant quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+        <article class="menu-product-card" id="matcha-heaven">
+          <img src="image/Rainsin Croasaint.jpg" alt="Matcha Heaven bun" class="menu-product-image">
+          <h3>Glazed Raisin Danish</h3>
+          <p>Layers packed with sweet raisins and finished with a glossy, honey-like glaze.</p>
+          <strong>RM 6.20</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Glazed Raisin Danish quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Glazed Raisin Danish quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+        <article class="menu-product-card" id="sugar-palmier-bun">
+          <img src="image/sugar.jpg" alt="Sugar palmier bun" class="menu-product-image">
+          <h3>Sugar Palmier Bun</h3>
+          <p>Heart-shaped buttery sweet roll dusted with a crunchy sugar finish.</p>
+          <strong>RM 6.20</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Sugar Palmier Bun quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Sugar Palmier Bun quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+        <article class="menu-product-card" id="belgian-choco-croissant">
+          <img src="image/Choco Croasaint.jpg" alt="Belgian chocolate croissant" class="menu-product-image">
+          <h3>Belgian Choco Croissant</h3>
+          <p>Buttery layers of classic French pastry wrapped around a rich dark chocolate center.</p>
+          <strong>RM 6.20</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Belgian Choco Croissant quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Belgian Choco Croissant quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+        <article class="menu-product-card" id="cafe-cream-bun">
+          <img src="image/Coffee Lover.jpg" alt="Cafe cream bun" class="menu-product-image">
+          <h3>Cafe Cream Bun</h3>
+          <p>A coffee-infused cookie crust wrapper with a warm, velvety cream.</p>
+          <strong>RM 4.90</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Cafe Cream Bun quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Cafe Cream Bun quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+      <article class="menu-product-card" id="classic-almond-croissant">
+          <img src="image/Corn Chesse Bun.jpg" alt="Classic almond croissant" class="menu-product-image">
+          <h3>Corn Cheesy Bun</h3>
+          <p>Fluffy bun made with sweet corn kernels and a rich, creamy cheese filling.</p>
+          <strong>RM 4.90</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Corn Cheesy Bun quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Corn Cheesy Bun quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+
+        <article class="menu-product-card" id="glazed-raisin-danish">
+          <img src="image/matcha heaven.jpg" alt="Glazed raisin danish" class="menu-product-image">
+          <h3>Matcha Heaven</h3>
+          <p>Soft matcha-infused sponge with a smooth, creamy filling.</p>
+          <strong>RM 4.90</strong>
+          <div class="cart-controls">
+            <button type="button" aria-label="Decrease Matcha Heaven quantity">-</button>
+            <span>0</span>
+            <button type="button" aria-label="Increase Matcha Heaven quantity">+</button>
+            <button class="add-cart-btn" type="button">Add To Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-cakes-section" id="cakes" aria-labelledby="menu-cakes-title">
+      <h2 id="menu-cakes-title">Cakes Every Day</h2>
+
+      <div class="cakes-list-container">
+        <div class="cake-list-item" id="peach-blossom-oolong">
+          <figure class="cake-item-image">
+            <img src="image/Oolong Peach 1.png" alt="Peach Blossom Oolong cake">
+          </figure>
+          <div class="cake-item-copy">
+            <p class="eyebrow">Signature slice</p>
+            <h3>Peach Blossom Oolong</h3>
+            <p class="cake-desc">Delicate oolong tea-infused sponge layered with sweet, juicy peach compote and light cream.</p>
+            <p class="cake-price">RM 129</p>
+            <div class="cart-controls">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span>0</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+              <button class="add-cart-btn" type="button">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cake-list-item" id="citrus-mango">
+          <figure class="cake-item-image">
+            <img src="image/Mango Orange.jpg" alt="Citrus Mango cake">
+          </figure>
+          <div class="cake-item-copy">
+            <p class="eyebrow">Fresh & Fruity</p>
+            <h3>Citrus Mango</h3>
+            <p class="cake-desc">Sweet tropical mango meets tangy citrus layers on a fluffy sponge, frosted with vanilla cream and cream dollops.</p>
+            <p class="cake-price">RM 118</p>
+            <div class="cart-controls">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span>0</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+              <button class="add-cart-btn" type="button">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cake-list-item" id="strawberry-lover">
+          <figure class="cake-item-image">
+            <img src="image/Strawberry Lover.jpg" alt="Strawberry Lover cake">
+          </figure>
+          <div class="cake-item-copy">
+            <p class="eyebrow">Classic Favorite</p>
+            <h3>Strawberry Lover</h3>
+            <p class="cake-desc">A minimalist masterpiece featuring a silky vanilla bean cream center, ringed perfectly by a crown of fresh, juicy strawberries and whimsical sugar daisies.</p>
+            <p class="cake-price">RM 129</p>
+            <div class="cart-controls">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span>0</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+              <button class="add-cart-btn" type="button">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cake-list-item" id="velvet-taro-lavender">
+          <figure class="cake-item-image">
+            <img src="image/Yam Yam.jpg" alt="Velvet Taro Lavender cake">
+          </figure>
+          <div class="cake-item-copy">
+            <p class="eyebrow">Unique Blend</p>
+            <h3>Velvet Taro Lavender</h3>
+            <p class="cake-desc">Filled with smooth, authentic yam paste, finished with a beautiful lavender-hued cream ruffle and delicate floral accents.</p>
+            <p class="cake-price">RM 129</p>
+            <div class="cart-controls">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span>0</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+              <button class="add-cart-btn" type="button">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+      </div> </section> <section class="contact-section menu-contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-brand">
+        <h2>Atelier de Bl&eacute;</h2>
+        <address>4574, Haley Road Street<br>Malaysia</address>
+      </div>
+
+      <div class="contact-details">
+        <h2 id="contact-title">Contact Us</h2>
+        <ul>
+          <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="tel:+60165461235">+6016 546 1235</a></li>
+          <li><i class="fa-brands fa-instagram" aria-hidden="true"></i><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Atelier de Bl&eacute; MYS</a></li>
+          <li><i class="fa-brands fa-facebook" aria-hidden="true"></i><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Atelier de Bl&eacute; MYS</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

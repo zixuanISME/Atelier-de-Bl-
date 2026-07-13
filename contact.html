@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Atelier de Blé - Find us on Instagram, WhatsApp, and Facebook.">
+  <title>Contact Us | Atelier de Blé</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Atelier de Blé home">Atelier de Blé</a>
+
+      <ul class="nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="#contact-section-target" class="active">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <form class="search-form" role="search">
+          <label class="sr-only" for="site-search">Search bakery items</label>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input id="site-search" type="search" placeholder="Search" aria-label="Search bakery items">
+        </form>
+        <a class="cart-link" href="checkout.html" aria-label="View cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-hero-header">
+      <h1>Atelier de Blé</h1>
+      <p class="bakery-address">4571, Heley Road, Starjel<br>Malaysia.</p>
+    </section>
+
+    <section class="contact-banner">
+      <div class="banner-overlay">
+        <h2>Crafting Sweet Moments, One Layer at a Time</h2>
+      </div>
+    </section>
+
+    <section class="social-channels-section" id="contact-section-target">
+      <div class="section-title-area">
+        <h3>To Contact Us...</h3>
+        <p>You can find us at here</p>
+      </div>
+
+      <div class="channels-grid">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="channel-card">
+          <div class="icon-wrapper instagram-icon">
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+          <h4>INSTAGRAM</h4>
+          <p>Atelier de Blé MYS</p>
+        </a>
+
+        <a href="https://wa.me/60165461235" target="_blank" rel="noopener" class="channel-card">
+          <div class="icon-wrapper whatsapp-icon">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <h4>WHATSAPP</h4>
+          <p>+6016 546 1235</p>
+        </a>
+
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="channel-card">
+          <div class="icon-wrapper facebook-icon">
+            <i class="fa-brands fa-facebook-f"></i>
+          </div>
+          <h4>FACEBOOK</h4>
+          <p>Atelier de Blé MYS</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="question-section" aria-labelledby="question-title">
+      <div class="question-divider" aria-hidden="true"></div>
+      <div class="question-card">
+        <div class="question-intro">
+          <p class="question-eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+          <h2 id="question-title">Have a question?</h2>
+          <p>Leave us a message and we will get back to you as soon as possible.</p>
+        </div>
+
+        <form class="question-form" action="#" method="post">
+          <div class="question-form-grid">
+            <div class="form-field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="contact-number">Contact number</label>
+              <input id="contact-number" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="contact-question">Your question</label>
+              <textarea id="contact-question" name="question" rows="5" required></textarea>
+            </div>
+          </div>
+          <button class="question-submit" type="submit">Send message <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <p class="form-success-message" role="status" aria-live="polite">Message sent!</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+<!-- 全站统一的 Footer 区域 -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <!-- 左侧：品牌信息 -->
+      <div class="footer-brand">
+        <h2 class="footer-logo">Atelier de Blé</h2>
+        <address class="footer-address">
+          4574, Haley Road Street<br>
+          Malaysia
+        </address>
+      </div>
+
+      <!-- 右侧：带有浅绿色圆圈图标的联系方式 -->
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="footer-icon-circle"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+            <a href="https://wa.me/60165461235" target="_blank">+6016 546 1235</a>
+          </li>
+          <li>
+            <span class="footer-icon-circle"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+            <a href="https://www.instagram.com/" target="_blank">Atelier de Blé MYS</a>
+          </li>
+          <li>
+            <span class="footer-icon-circle"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+            <a href="https://www.facebook.com/" target="_blank">Atelier de Blé MYS</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 1. 这里是原有的 footer 结束标签，我们要把它提到浅色底栏的前面 -->
+    </div> 
+  </footer>
+
+  <!-- 2. 把浅色底栏完全拿到 footer 外面来，强制百分之百宽 -->
+  <div class="footer-bottom" style="background-color: #fdfbf7; display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; width: 100%; box-sizing: border-box;">
+    <p style="color: #574331; margin: 0;">&copy; 2026 Atelier de Blé. Crafted fresh daily.</p>
+    <a href="#" class="back-to-top" style="color: #312215; text-decoration: none; font-weight: 700;">Back to top</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

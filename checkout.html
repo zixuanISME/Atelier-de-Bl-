@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Checkout for Atelier de Ble bakery orders.">
+  <title>Checkout | Atelier de Bl&eacute;</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="checkout-page">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html#home" aria-label="Atelier de Ble home">Atelier de Bl&eacute;</a>
+
+      <ul class="nav-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="cart-link" href="checkout.html" aria-label="Checkout">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="checkout-main">
+    <section class="checkout-panel" aria-labelledby="checkout-title">
+      <div class="checkout-heading">
+        <p class="eyebrow">Almost ready</p>
+        <h1 id="checkout-title">Checkout</h1>
+        <p>Review your bakery pickup details and complete your order.</p>
+      </div>
+
+      <div class="checkout-grid">
+        <form class="checkout-form" id="checkout-form">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Your name">
+          </label>
+
+          <label>
+            Phone Number
+            <input type="tel" name="phone" placeholder="+60">
+          </label>
+
+          <label>
+            Pickup Date
+            <input type="date" name="pickup-date">
+          </label>
+
+          <label>
+            Notes
+            <textarea name="notes" rows="5" placeholder="Cake message, allergies, or pickup notes"></textarea>
+          </label>
+
+        </form>
+
+        <aside class="order-summary" aria-label="Order summary">
+          <h2>Order Summary</h2>
+          <div class="summary-items" aria-live="polite"></div>
+          <dl>
+            <div>
+              <dt>Subtotal</dt>
+              <dd data-subtotal>RM 0.00</dd>
+            </div>
+            <div>
+              <dt>Pickup</dt>
+              <dd>Free</dd>
+            </div>
+            <div class="summary-total">
+              <dt>Total</dt>
+              <dd data-total>RM 0.00</dd>
+            </div>
+          </dl>
+          <button class="btn btn-primary checkout-submit" type="button">Place Order</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
